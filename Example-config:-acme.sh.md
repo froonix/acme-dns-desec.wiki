@@ -1,0 +1,2 @@
+* Create a symlink for the hook:<br />`ln -s ~/acme-dns-inwx/scripts/acme.sh-desec ~/.acme.sh/dns_fnx_desec.sh`
+* Issue a test certificate:<br />`acme.sh --dns dns_fnx_desec --dnssleep 300 --test --issue -d 'example.org' -d '*.example.org'`
